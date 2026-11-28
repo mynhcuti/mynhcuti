@@ -127,11 +127,42 @@ const quangMinh = {
 
 ---
 
+## 🌐 Mạng xã hội & Kết nối — *Connect With Me*
+
 <div align="center">
 
-### 🤝 Kết nối cùng mình — *Let's Connect & Build Something Cool!*
+<!-- Thay các đường dẫn YOUR_..._LINK bên dưới bằng link trang cá nhân của bạn (có thể xóa dòng nào không dùng) -->
+<p align="center">
+  <a href="https://facebook.com/YOUR_FACEBOOK_LINK" target="_blank">
+    <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
+  </a>
+  <a href="https://instagram.com/YOUR_INSTAGRAM_LINK" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://tiktok.com/@YOUR_TIKTOK_LINK" target="_blank">
+    <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
+  </a>
+  <a href="https://discord.com/users/YOUR_DISCORD_ID" target="_blank">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
+  </a>
+  <a href="https://t.me/YOUR_TELEGRAM_LINK" target="_blank">
+    <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
+  </a>
+  <a href="https://zalo.me/YOUR_PHONE_OR_ZALO" target="_blank">
+    <img src="https://img.shields.io/badge/Zalo-0068FF?style=for-the-badge&logo=zalo&logoColor=white" alt="Zalo" />
+  </a>
+  <a href="https://youtube.com/@YOUR_YOUTUBE_LINK" target="_blank">
+    <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  </a>
+  <a href="https://linkedin.com/in/YOUR_LINKEDIN_LINK" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:mynhcuti0610@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+</p>
 
-Nếu bạn quan tâm đến **3D Web**, **AI Agents**, **UI/UX Design Systems** hoặc muốn hợp tác trong các dự án thú vị, đừng ngần ngại liên hệ với mình qua [**mynhcuti0610@gmail.com**](mailto:mynhcuti0610@gmail.com) nhé!
+Nếu bạn quan tâm đến **3D Web**, **AI Agents**, **UI/UX Design Systems** hoặc muốn hợp tác trong các dự án thú vị, đừng ngần ngại kết nối với mình nhé! ✨
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:9333EA,100:4F46E5&height=115&section=footer" alt="Footer Wave" />
 
