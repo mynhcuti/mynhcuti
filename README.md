@@ -133,31 +133,31 @@ const quangMinh = {
 
 <!-- Thay các đường dẫn YOUR_..._LINK bên dưới bằng link trang cá nhân của bạn (có thể xóa dòng nào không dùng) -->
 <p align="center">
-  <a href="https://facebook.com/YOUR_FACEBOOK_LINK" target="_blank">
+  <a href="https://www.facebook.com/qminmeomeo" target="_blank">
     <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" />
   </a>
-  <a href="https://instagram.com/YOUR_INSTAGRAM_LINK" target="_blank">
+  <a href="https://instagram.com/nguynquminh" target="_blank">
     <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
-  <a href="https://tiktok.com/@YOUR_TIKTOK_LINK" target="_blank">
+  <a href="https://tiktok.com/@qminmeomeo" target="_blank">
     <img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
   </a>
-  <a href="https://discord.com/users/YOUR_DISCORD_ID" target="_blank">
+  <a href="https://discord.com/users/qminmeomeo" target="_blank">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
-  <a href="https://t.me/YOUR_TELEGRAM_LINK" target="_blank">
+  <a href="https://t.me/qminmeomeo" target="_blank">
     <img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram" />
   </a>
-  <a href="https://zalo.me/YOUR_PHONE_OR_ZALO" target="_blank">
+  <a href="https://zalo.me/0919402200" target="_blank">
     <img src="https://img.shields.io/badge/Zalo-0068FF?style=for-the-badge&logo=zalo&logoColor=white" alt="Zalo" />
   </a>
-  <a href="https://youtube.com/@YOUR_YOUTUBE_LINK" target="_blank">
+  <a href="https://www.youtube.com/@nguynquminhh" target="_blank">
     <img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
   </a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_LINK" target="_blank">
+  <a href="https://www.linkedin.com/in/quang-minh-nguyen-336baa447/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:mynhcuti0610@gmail.com">
+  <a href="mailto:nguyenquangminhgaylgbt2608@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
 </p>
