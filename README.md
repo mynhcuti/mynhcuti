@@ -119,8 +119,8 @@ const quangMinh = {
 <br/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=mynhcuti&bg_color=0D1117&color=A855F7&line=EC4899&point=FFFFFF&area=true&hide_border=true" />
-  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=mynhcuti&theme=tokyo-night&area=true&hide_border=true" alt="Contribution Graph" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mynhcuti&theme=tokyonight" />
+  <img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mynhcuti&theme=default" alt="Contribution Graph" />
 </picture>
 
 </div>
